@@ -7,9 +7,9 @@ Independent Researcher · Mathematics, Physics & Systems Engineering
 
 #### Releases (Reverse Chronological)
 
-- **`2026-12-22`** · **[Monograph]** [**Yao's Horizon-Efficiency Calculus (Y-HEC)**](https://github.com/yuyoyth/Y-HEC) `v3.0.0`  
-  Five volumes (2 Core Methodology + 3 Worked Mathematical Examples) on zero-order self-loop mode isolation, channel scale ratios, quotient-kernel tests, and exact rational square completion before estimation. Bilingual Markdown and 10 full-text vector PDFs (252 pages).  
-  [Scholarly Portal & PDFs](https://yuyoyth.github.io/Y-HEC/) · [DOI 10.5281/zenodo.25534406](https://doi.org/10.5281/zenodo.25534406) · [OSF DOI 10.17605/OSF.IO/RVK5J](https://doi.org/10.17605/OSF.IO/RVK5J)
+- **2026-12-27** · **[Monograph]** [**Yao's Horizon-Efficiency Calculus (Y-HEC)**](https://github.com/yuyoyth/Y-HEC) `v3.1.0`  
+  Five volumes (2 Core Methodology + 3 Worked Mathematical Examples) on zero-order self-loop mode isolation, channel scale ratios, quotient-kernel tests, and exact rational square completion before estimation. Bilingual Markdown and 10 full-text vector PDFs (274 pages: 147 EN + 127 ZH). v3.1.0 adds verified volume-end academic reference lists while keeping all core mathematical contents unchanged from v3.0.0.  
+  [Scholarly Portal & PDFs](https://yuyoyth.github.io/Y-HEC/) · [DOI 10.5281/zenodo.25682019](https://doi.org/10.5281/zenodo.25682019) · [Concept DOI 10.5281/zenodo.25534405](https://doi.org/10.5281/zenodo.25534405) · [OSF DOI 10.17605/OSF.IO/RVK5J](https://doi.org/10.17605/OSF.IO/RVK5J)
 
 - **`2026-12-20`** · **[Systems Engineering]** [**cefec — Compressed-Envelope Forward Error Correction**](https://github.com/yuyoyth/cefec) `v1.0.0`  
   Zero-dependency C11 multi-mode frame codec paired with a single-buffer, in-place Cauchy `GF(256)` erasure recovery channel operating directly on variable-length compressed wire envelopes (zero steady-state heap allocations).  
@@ -30,9 +30,9 @@ Independent Researcher · Mathematics, Physics & Systems Engineering
 
 #### 公开成果与工程发布轨迹（时间倒序）
 
-- **`2026-12-22`** · **[数学专著]** [**视界效率运算法则（Y-HEC）**](https://github.com/yuyoyth/Y-HEC) `v3.0.0`  
-  核心方法论两卷与数学参考算例三卷：讨论零阶驻留分量分离、通道尺度效率比、商核判据与有理配方精确相消。含中英双语 Markdown 与 10 份全文矢量 PDF（共 252 页）。  
-  [学术门户与单卷 PDF](https://yuyoyth.github.io/Y-HEC/) · [DOI 10.5281/zenodo.25534406](https://doi.org/10.5281/zenodo.25534406) · [OSF DOI 10.17605/OSF.IO/RVK5J](https://doi.org/10.17605/OSF.IO/RVK5J)
+- **2026-12-27** · **[数学专著]** [**视界效率运算法则（Y-HEC）**](https://github.com/yuyoyth/Y-HEC) `v3.1.0`  
+  核心方法论两卷与数学参考算例三卷：讨论零阶驻留分量分离、通道尺度效率比、商核判据与有理配方精确相消。含中英双语 Markdown 与 10 份全文矢量 PDF（共 274 页：英文 147 页 + 中文 127 页）。v3.1.0 增补五卷经核实的学术参考文献表，五卷正文核心数学内容较 v3.0.0 完全未作改动。  
+  [学术门户与单卷 PDF](https://yuyoyth.github.io/Y-HEC/) · [DOI 10.5281/zenodo.25682019](https://doi.org/10.5281/zenodo.25682019) · [Concept DOI 10.5281/zenodo.25534405](https://doi.org/10.5281/zenodo.25534405) · [OSF DOI 10.17605/OSF.IO/RVK5J](https://doi.org/10.17605/OSF.IO/RVK5J)
 
 - **`2026-12-20`** · **[系统工程]** [**cefec — 压缩包络前向纠删码通道**](https://github.com/yuyoyth/cefec) `v1.0.0`  
   零外部依赖纯 C11 多模态帧编解码器与单缓冲区原位 Cauchy `GF(256)` 擦除恢复通道，直接在变长压缩包络上执行丢包恢复，稳态热路径零堆内存分配。  
